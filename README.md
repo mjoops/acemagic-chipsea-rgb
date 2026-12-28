@@ -8,14 +8,16 @@ The script has been tested only on an ACEMAGIC S3A with an Intel Core i5-13420H 
 
 ```bash
 sudo python3 ace_chipse_rgb.py status
-sudo python3 ace_chipse_rgb.py rainbow
-sudo python3 ace_chipse_rgb.py breathe
-sudo python3 ace_chipse_rgb.py color
-sudo python3 ace_chipse_rgb.py auto
-sudo python3 ace_chipse_rgb.py off
 ```
 
-Running the script without an argument shows the current mode. `color` and `color-cycle` select the same effect.
+| Option | Description |
+| --- | --- |
+| `status` | Shows the current lighting mode. |
+| `rainbow` | Displays a rainbow effect across the LEDs. |
+| `breathe` | Gradually brightens and dims the LEDs. |
+| `color` or `color-cycle` | Cycles through colors one at a time. |
+| `auto` | Uses the controller’s automatic lighting mode. |
+| `off` | Turns off the RGB lighting. |
 
 The script accesses EC register `0xFC` directly without checking the board model. Use it only on your own risk.
 
